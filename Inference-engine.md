@@ -33,6 +33,4 @@ Disadvantages of backward chaining:
 
 - Goal has to be known
 
-Source of information:
-
-- [Introduction to AI — Week 2](https://www.cs.bham.ac.uk/~mmk/Teaching/AI/l2.html)
+Source of information: [Introduction to AI — Week 2](https://www.cs.bham.ac.uk/~mmk/Teaching/AI/l2.html)
