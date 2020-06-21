@@ -89,7 +89,7 @@ Let's take a look at the truth table of each operator:
 
 **Each rule should have exactly one implication operator.**
 
-An implication operator divides each rule into two parts: a condition (right path) and a conclusion (left part).
+An implication operator divides each rule into two parts: a condition (left part) and a conclusion (right part).
 
 The result of implication must be equal to true because the rule must be truthy.
 
